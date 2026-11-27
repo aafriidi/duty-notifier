@@ -1,0 +1,7 @@
+{
+  "name": "duty-cmc-notifier",
+  "private": true,
+  "main": "notify.js",
+  "engines": { "node": ">=20" },
+  "dependencies": { "firebase-admin": "^12.7.0" }
+}
